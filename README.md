@@ -1,5 +1,7 @@
 # ARXM-30115: Necessary Condition for Crepant Resolutions of Wild $\mathbb{Z}/p^n\mathbb{Z}$-Quotient Varieties (Lean 4)
 
+[![unsolved-science PR](https://img.shields.io/badge/unsolved--science-PR%20%234716-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4716)
+
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) formalization and complete affirmative resolution of **Problem 4.4** from Takehiko Yasuda, *Open problems in the wild McKay correspondence and related fields* ([arXiv:2107.07073v1](https://arxiv.org/abs/2107.07073v1), `source/McKay_Proceedings-4.tex` lines 486–493; *Adv. Stud. Pure Math.* 88, 2023).
 
 > **Note on Scope:** Problem 7.3 (`source/McKay_Proceedings-4.tex` line 681, comparing the two definitions of the $w$-function) is excluded from this repository.
