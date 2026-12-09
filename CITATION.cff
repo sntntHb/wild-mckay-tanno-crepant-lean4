@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "ARXM-30115: Necessary Condition for Crepant Resolutions of Wild $\mathbb{Z}/p^n\mathbb{Z}$-Quotient Varieties (Lean 4)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/wild-mckay-tanno-crepant-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-09"
