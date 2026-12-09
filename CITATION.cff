@@ -8,3 +8,8 @@ repository-code: "https://github.com/sntntHb/wild-mckay-tanno-crepant-lean4"
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-09"
+doi: "10.5281/zenodo.24990834"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24990834"
+    description: "Zenodo archive for v1.0.0"
